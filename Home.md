@@ -1,0 +1,1 @@
+The files simple.html and samples of viz.png are for the simple site development - not needed now for this project!
