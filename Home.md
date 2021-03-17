@@ -1,1 +1,1 @@
-The files simple.html and samples of viz.png are for the simple site development - not needed now for this project!
+The files simple.html and samples of viz.png were used for the simple site development - not needed now for this project!
